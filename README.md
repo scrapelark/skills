@@ -20,7 +20,7 @@ plan works).
 
 Disclosure: the skills route to paid Apify Actors built by ScrapeLark:
 [AliExpress Search Scraper](https://apify.com/scrapelark/aliexpress-search-scraper) ($2 per 1,000 products) and
-[AliExpress Product Details Scraper](https://apify.com/scrapelark/aliexpress-product-details) ($7 per 1,000 products).
+[AliExpress Product Details Scraper](https://apify.com/scrapelark/aliexpress-product-details) ($3 per 1,000 products).
 You pay only for products that come back with data.
 
 Node.js example: [how-to-scrape-aliexpress-product-details-in-nodejs](https://github.com/scrapelark/how-to-scrape-aliexpress-product-details-in-nodejs)
