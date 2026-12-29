@@ -29,7 +29,8 @@ Out of scope (the boundary):
 
 - "Log in to my AliExpress account and place an order" or "read my orders": the Actors read public product and
   search pages only and do nothing in an account.
-- Review texts, or other stores (Amazon, Temu, eBay): use the `apify-ecommerce` skill for other stores.
+- Temu products: use the `apify-temu-product-data` skill.
+- Review texts, or other stores (Amazon, eBay): use the `apify-ecommerce` skill for other stores.
 
 ## Prerequisites
 
@@ -47,14 +48,14 @@ Out of scope (the boundary):
    - Full research → search first, keep the rows the user wants, pass their `productUrl` to the details Actor.
 2. **Fetch the input schema** instead of guessing field names or allowed values:
 
-       apify actors info "scrapelark/aliexpress-search-scraper" --input --json \
+       apify actors info "scrapelark/aliexpress-search-scraper" --input \
          --user-agent apify-awesome-skills/apify-aliexpress-product-data 2>/dev/null
 
-       apify actors info "scrapelark/aliexpress-product-details" --input --json \
+       apify actors info "scrapelark/aliexpress-product-details" --input \
          --user-agent apify-awesome-skills/apify-aliexpress-product-data 2>/dev/null
 
 3. **Set a limit and state the cost** before running: `maxResults` (search) or `maxItems` (details). Prices are
-   below. Ask the user first if the estimate is above about $1 (more than ~140 detail products or ~500 search
+   below. Ask the user first if the estimate is above about $1 (more than ~330 detail products or ~500 search
    products).
 4. **Run the Actor** (examples below). The `--json` output of `apify actors call` gives the run ID as `run.id` and
    the dataset ID as `storage.defaultDatasetId`; fetch the rows from that dataset.
